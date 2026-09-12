@@ -1,5 +1,7 @@
 ## Hi there 👋
 
+I'm studying AI and exploring AI agents, automation, and open source.
+
 <!--
 **osm2345679/osm2345679** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
